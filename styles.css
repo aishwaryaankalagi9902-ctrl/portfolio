@@ -5,6 +5,18 @@
   padding: 0;
   box-sizing: border-box;
 }
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Adjust based on your navbar height */
+
+}
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--primary);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
 /* CSS Custom Properties(variables -dry principle)*/
 :root{
 
